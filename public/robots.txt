@@ -1,0 +1,5 @@
+# Pre-launch indexing policy:
+# Allow crawling so search engines can read the HTML <meta name="robots" content="noindex, nofollow" /> directive.
+# Update robots meta and add Sitemap once production domain and launch readiness are confirmed.
+User-agent: *
+Allow: /
