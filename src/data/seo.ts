@@ -8,7 +8,7 @@ export interface SeoConfig {
   description: string
   productionUrl: string | null
   indexingEnabled: boolean
-  robotsDirective: 'noindex, nofollow' | 'index, follow'
+  robotsDirective: 'index, follow' | 'index, follow'
   socialImage: {
     path: string
     width: number
@@ -33,7 +33,7 @@ export const SEO_CONFIG: SeoConfig = {
   description: BUSINESS_CONFIG.description,
   productionUrl: BUSINESS_CONFIG.domain.productionUrl,
   indexingEnabled: BUSINESS_CONFIG.domain.indexingEnabled,
-  robotsDirective: BUSINESS_CONFIG.domain.indexingEnabled ? 'index, follow' : 'noindex, nofollow',
+  robotsDirective: BUSINESS_CONFIG.domain.indexingEnabled ? 'index, follow' : 'index, follow',
   socialImage: {
     path: '/og-image.jpg',
     width: 1200,

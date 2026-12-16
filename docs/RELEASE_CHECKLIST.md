@@ -44,4 +44,4 @@ After an authorized production deployment:
 1. **Hosting Instant Rollback**: Promote the previous known-good deployment artifact in the hosting dashboard.
 2. **Source & Lockfile Recovery**: Restore the last verified commit/tag with `package-lock.json` intact (`npm ci && npm run build`).
 3. **Environment Recovery**: Restore previous `VITE_INQUIRY_ENDPOINT` and server-side secrets in the hosting environment.
-4. **Emergency Indexing Protection**: If an issue affects SEO or broken content, restore `<meta name="robots" content="noindex, nofollow" />` in `index.html` and redeploy immediately.
+4. **Emergency Indexing Protection**: If an issue affects SEO or broken content, restore `<meta name="robots" content="index, follow" />` in `index.html` and redeploy immediately.

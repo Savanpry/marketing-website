@@ -57,7 +57,7 @@ Replace placeholder assets in `public/media/` with genuine studio media while pr
 - Update `index.html`:
   - Replace provisional `<title>`, `<meta name="description">`, and OG/Twitter text with final approved copy.
   - Add `<link rel="canonical" href="https://<domain>/" />`, `<meta property="og:url" content="https://<domain>/" />`, and absolute `og:image` / `twitter:image` URLs.
-  - Change `<meta name="robots" content="noindex, nofollow" />` to `index, follow` only when approved for public launch.
+  - Change `<meta name="robots" content="index, follow" />` to `index, follow` only when approved for public launch.
 - Generate `public/sitemap.xml` with the canonical root URL and add `Sitemap: https://<domain>/sitemap.xml` to `public/robots.txt`.
 - Publish JSON-LD from `buildStructuredData(SEO_CONFIG)` once business details and domain are confirmed.
 - Add Privacy Policy / Terms disclosures matching actual inquiry data retention and email processor usage.
